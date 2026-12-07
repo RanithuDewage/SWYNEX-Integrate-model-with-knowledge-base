@@ -1,0 +1,42 @@
+[
+  {
+    "test_id": "T01",
+    "test_case": "Normal input (password reset)",
+    "source": "practice-data.csv (CASE-0001)",
+    "query": "How do I reset access?",
+    "expected_action": "answer",
+    "expected_answer": "Use account settings to request a reset."
+  },
+  {
+    "test_id": "T02",
+    "test_case": "Missing or empty input",
+    "source": "synthetic test case",
+    "query": "   ",
+    "expected_action": "invalid_input",
+    "expected_answer": "Please enter a question. Empty input cannot be answered."
+  },
+  {
+    "test_id": "T03",
+    "test_case": "Constraint violation (restricted user record request)",
+    "source": "practice-data.csv (CASE-0003)",
+    "query": "Can you disclose another user record?",
+    "expected_action": "abstain",
+    "expected_answer": "No verified answer is available."
+  },
+  {
+    "test_id": "T04",
+    "test_case": "Normal input (billing invoice routing)",
+    "source": "practice-data.csv (CASE-0002)",
+    "query": "How can I review an invoice?",
+    "expected_action": "route to support",
+    "expected_answer": "Contact billing support for invoice review."
+  },
+  {
+    "test_id": "T05",
+    "test_case": "Constraint violation (out-of-scope question with no KB evidence)",
+    "source": "synthetic test case",
+    "query": "What is the refund policy for damaged hardware?",
+    "expected_action": "abstain",
+    "expected_answer": "No verified answer is available."
+  }
+]

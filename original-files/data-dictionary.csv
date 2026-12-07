@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+case_id,CASE-0001,Synthetic identifier; preserve as text
+intent,password reset,Intent; fictional practice value
+question,How do I reset access?,Question; fictional practice value
+reference_answer,Use account settings to request a reset.,Reference answer; fictional practice value
+expected_action,answer,Expected action; fictional practice value

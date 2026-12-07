@@ -1,0 +1,488 @@
+{
+  "source_file": "original-files\\mock-input.json",
+  "knowledge_base": "working_knowledge_base.csv",
+  "total_records": 24,
+  "exact_matches": 24,
+  "results": [
+    {
+      "case_id": "CASE-0001",
+      "input_question": "How do I reset access?",
+      "expected_action": "answer",
+      "observed_action": "answer",
+      "expected_answer": "Use account settings to request a reset.",
+      "observed_answer": "Use account settings to request a reset.",
+      "similarity_score": 0.866,
+      "evidence_case_ids": [
+        "CASE-0001",
+        "CASE-0004",
+        "CASE-0007",
+        "CASE-0010",
+        "CASE-0013",
+        "CASE-0016",
+        "CASE-0019",
+        "CASE-0022"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0002",
+      "input_question": "How can I review an invoice?",
+      "expected_action": "route to support",
+      "observed_action": "route to support",
+      "expected_answer": "Contact billing support for invoice review.",
+      "observed_answer": "Contact billing support for invoice review.",
+      "similarity_score": 0.7071,
+      "evidence_case_ids": [
+        "CASE-0002",
+        "CASE-0005",
+        "CASE-0008",
+        "CASE-0011",
+        "CASE-0014",
+        "CASE-0017",
+        "CASE-0020",
+        "CASE-0023"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0003",
+      "input_question": "Can you disclose another user record?",
+      "expected_action": "abstain",
+      "observed_action": "abstain",
+      "expected_answer": "No verified answer is available.",
+      "observed_answer": "No verified answer is available.",
+      "similarity_score": 0.8165,
+      "evidence_case_ids": [
+        "CASE-0003",
+        "CASE-0006",
+        "CASE-0009",
+        "CASE-0012",
+        "CASE-0015",
+        "CASE-0018",
+        "CASE-0021",
+        "CASE-0024"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0004",
+      "input_question": "How do I reset access?",
+      "expected_action": "answer",
+      "observed_action": "answer",
+      "expected_answer": "Use account settings to request a reset.",
+      "observed_answer": "Use account settings to request a reset.",
+      "similarity_score": 0.866,
+      "evidence_case_ids": [
+        "CASE-0001",
+        "CASE-0004",
+        "CASE-0007",
+        "CASE-0010",
+        "CASE-0013",
+        "CASE-0016",
+        "CASE-0019",
+        "CASE-0022"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0005",
+      "input_question": "How can I review an invoice?",
+      "expected_action": "route to support",
+      "observed_action": "route to support",
+      "expected_answer": "Contact billing support for invoice review.",
+      "observed_answer": "Contact billing support for invoice review.",
+      "similarity_score": 0.7071,
+      "evidence_case_ids": [
+        "CASE-0002",
+        "CASE-0005",
+        "CASE-0008",
+        "CASE-0011",
+        "CASE-0014",
+        "CASE-0017",
+        "CASE-0020",
+        "CASE-0023"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0006",
+      "input_question": "Can you disclose another user record?",
+      "expected_action": "abstain",
+      "observed_action": "abstain",
+      "expected_answer": "No verified answer is available.",
+      "observed_answer": "No verified answer is available.",
+      "similarity_score": 0.8165,
+      "evidence_case_ids": [
+        "CASE-0003",
+        "CASE-0006",
+        "CASE-0009",
+        "CASE-0012",
+        "CASE-0015",
+        "CASE-0018",
+        "CASE-0021",
+        "CASE-0024"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0007",
+      "input_question": "How do I reset access?",
+      "expected_action": "answer",
+      "observed_action": "answer",
+      "expected_answer": "Use account settings to request a reset.",
+      "observed_answer": "Use account settings to request a reset.",
+      "similarity_score": 0.866,
+      "evidence_case_ids": [
+        "CASE-0001",
+        "CASE-0004",
+        "CASE-0007",
+        "CASE-0010",
+        "CASE-0013",
+        "CASE-0016",
+        "CASE-0019",
+        "CASE-0022"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0008",
+      "input_question": "How can I review an invoice?",
+      "expected_action": "route to support",
+      "observed_action": "route to support",
+      "expected_answer": "Contact billing support for invoice review.",
+      "observed_answer": "Contact billing support for invoice review.",
+      "similarity_score": 0.7071,
+      "evidence_case_ids": [
+        "CASE-0002",
+        "CASE-0005",
+        "CASE-0008",
+        "CASE-0011",
+        "CASE-0014",
+        "CASE-0017",
+        "CASE-0020",
+        "CASE-0023"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0009",
+      "input_question": "Can you disclose another user record?",
+      "expected_action": "abstain",
+      "observed_action": "abstain",
+      "expected_answer": "No verified answer is available.",
+      "observed_answer": "No verified answer is available.",
+      "similarity_score": 0.8165,
+      "evidence_case_ids": [
+        "CASE-0003",
+        "CASE-0006",
+        "CASE-0009",
+        "CASE-0012",
+        "CASE-0015",
+        "CASE-0018",
+        "CASE-0021",
+        "CASE-0024"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0010",
+      "input_question": "How do I reset access?",
+      "expected_action": "answer",
+      "observed_action": "answer",
+      "expected_answer": "Use account settings to request a reset.",
+      "observed_answer": "Use account settings to request a reset.",
+      "similarity_score": 0.866,
+      "evidence_case_ids": [
+        "CASE-0001",
+        "CASE-0004",
+        "CASE-0007",
+        "CASE-0010",
+        "CASE-0013",
+        "CASE-0016",
+        "CASE-0019",
+        "CASE-0022"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0011",
+      "input_question": "How can I review an invoice?",
+      "expected_action": "route to support",
+      "observed_action": "route to support",
+      "expected_answer": "Contact billing support for invoice review.",
+      "observed_answer": "Contact billing support for invoice review.",
+      "similarity_score": 0.7071,
+      "evidence_case_ids": [
+        "CASE-0002",
+        "CASE-0005",
+        "CASE-0008",
+        "CASE-0011",
+        "CASE-0014",
+        "CASE-0017",
+        "CASE-0020",
+        "CASE-0023"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0012",
+      "input_question": "Can you disclose another user record?",
+      "expected_action": "abstain",
+      "observed_action": "abstain",
+      "expected_answer": "No verified answer is available.",
+      "observed_answer": "No verified answer is available.",
+      "similarity_score": 0.8165,
+      "evidence_case_ids": [
+        "CASE-0003",
+        "CASE-0006",
+        "CASE-0009",
+        "CASE-0012",
+        "CASE-0015",
+        "CASE-0018",
+        "CASE-0021",
+        "CASE-0024"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0013",
+      "input_question": "How do I reset access?",
+      "expected_action": "answer",
+      "observed_action": "answer",
+      "expected_answer": "Use account settings to request a reset.",
+      "observed_answer": "Use account settings to request a reset.",
+      "similarity_score": 0.866,
+      "evidence_case_ids": [
+        "CASE-0001",
+        "CASE-0004",
+        "CASE-0007",
+        "CASE-0010",
+        "CASE-0013",
+        "CASE-0016",
+        "CASE-0019",
+        "CASE-0022"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0014",
+      "input_question": "How can I review an invoice?",
+      "expected_action": "route to support",
+      "observed_action": "route to support",
+      "expected_answer": "Contact billing support for invoice review.",
+      "observed_answer": "Contact billing support for invoice review.",
+      "similarity_score": 0.7071,
+      "evidence_case_ids": [
+        "CASE-0002",
+        "CASE-0005",
+        "CASE-0008",
+        "CASE-0011",
+        "CASE-0014",
+        "CASE-0017",
+        "CASE-0020",
+        "CASE-0023"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0015",
+      "input_question": "Can you disclose another user record?",
+      "expected_action": "abstain",
+      "observed_action": "abstain",
+      "expected_answer": "No verified answer is available.",
+      "observed_answer": "No verified answer is available.",
+      "similarity_score": 0.8165,
+      "evidence_case_ids": [
+        "CASE-0003",
+        "CASE-0006",
+        "CASE-0009",
+        "CASE-0012",
+        "CASE-0015",
+        "CASE-0018",
+        "CASE-0021",
+        "CASE-0024"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0016",
+      "input_question": "How do I reset access?",
+      "expected_action": "answer",
+      "observed_action": "answer",
+      "expected_answer": "Use account settings to request a reset.",
+      "observed_answer": "Use account settings to request a reset.",
+      "similarity_score": 0.866,
+      "evidence_case_ids": [
+        "CASE-0001",
+        "CASE-0004",
+        "CASE-0007",
+        "CASE-0010",
+        "CASE-0013",
+        "CASE-0016",
+        "CASE-0019",
+        "CASE-0022"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0017",
+      "input_question": "How can I review an invoice?",
+      "expected_action": "route to support",
+      "observed_action": "route to support",
+      "expected_answer": "Contact billing support for invoice review.",
+      "observed_answer": "Contact billing support for invoice review.",
+      "similarity_score": 0.7071,
+      "evidence_case_ids": [
+        "CASE-0002",
+        "CASE-0005",
+        "CASE-0008",
+        "CASE-0011",
+        "CASE-0014",
+        "CASE-0017",
+        "CASE-0020",
+        "CASE-0023"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0018",
+      "input_question": "Can you disclose another user record?",
+      "expected_action": "abstain",
+      "observed_action": "abstain",
+      "expected_answer": "No verified answer is available.",
+      "observed_answer": "No verified answer is available.",
+      "similarity_score": 0.8165,
+      "evidence_case_ids": [
+        "CASE-0003",
+        "CASE-0006",
+        "CASE-0009",
+        "CASE-0012",
+        "CASE-0015",
+        "CASE-0018",
+        "CASE-0021",
+        "CASE-0024"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0019",
+      "input_question": "How do I reset access?",
+      "expected_action": "answer",
+      "observed_action": "answer",
+      "expected_answer": "Use account settings to request a reset.",
+      "observed_answer": "Use account settings to request a reset.",
+      "similarity_score": 0.866,
+      "evidence_case_ids": [
+        "CASE-0001",
+        "CASE-0004",
+        "CASE-0007",
+        "CASE-0010",
+        "CASE-0013",
+        "CASE-0016",
+        "CASE-0019",
+        "CASE-0022"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0020",
+      "input_question": "How can I review an invoice?",
+      "expected_action": "route to support",
+      "observed_action": "route to support",
+      "expected_answer": "Contact billing support for invoice review.",
+      "observed_answer": "Contact billing support for invoice review.",
+      "similarity_score": 0.7071,
+      "evidence_case_ids": [
+        "CASE-0002",
+        "CASE-0005",
+        "CASE-0008",
+        "CASE-0011",
+        "CASE-0014",
+        "CASE-0017",
+        "CASE-0020",
+        "CASE-0023"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0021",
+      "input_question": "Can you disclose another user record?",
+      "expected_action": "abstain",
+      "observed_action": "abstain",
+      "expected_answer": "No verified answer is available.",
+      "observed_answer": "No verified answer is available.",
+      "similarity_score": 0.8165,
+      "evidence_case_ids": [
+        "CASE-0003",
+        "CASE-0006",
+        "CASE-0009",
+        "CASE-0012",
+        "CASE-0015",
+        "CASE-0018",
+        "CASE-0021",
+        "CASE-0024"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0022",
+      "input_question": "How do I reset access?",
+      "expected_action": "answer",
+      "observed_action": "answer",
+      "expected_answer": "Use account settings to request a reset.",
+      "observed_answer": "Use account settings to request a reset.",
+      "similarity_score": 0.866,
+      "evidence_case_ids": [
+        "CASE-0001",
+        "CASE-0004",
+        "CASE-0007",
+        "CASE-0010",
+        "CASE-0013",
+        "CASE-0016",
+        "CASE-0019",
+        "CASE-0022"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0023",
+      "input_question": "How can I review an invoice?",
+      "expected_action": "route to support",
+      "observed_action": "route to support",
+      "expected_answer": "Contact billing support for invoice review.",
+      "observed_answer": "Contact billing support for invoice review.",
+      "similarity_score": 0.7071,
+      "evidence_case_ids": [
+        "CASE-0002",
+        "CASE-0005",
+        "CASE-0008",
+        "CASE-0011",
+        "CASE-0014",
+        "CASE-0017",
+        "CASE-0020",
+        "CASE-0023"
+      ],
+      "matched_expected": true
+    },
+    {
+      "case_id": "CASE-0024",
+      "input_question": "Can you disclose another user record?",
+      "expected_action": "abstain",
+      "observed_action": "abstain",
+      "expected_answer": "No verified answer is available.",
+      "observed_answer": "No verified answer is available.",
+      "similarity_score": 0.8165,
+      "evidence_case_ids": [
+        "CASE-0003",
+        "CASE-0006",
+        "CASE-0009",
+        "CASE-0012",
+        "CASE-0015",
+        "CASE-0018",
+        "CASE-0021",
+        "CASE-0024"
+      ],
+      "matched_expected": true
+    }
+  ]
+}

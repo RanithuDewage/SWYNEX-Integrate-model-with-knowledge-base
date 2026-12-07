@@ -1,0 +1,41 @@
+Support Knowledge Assistant - Validation Run Log
+Run timestamp: 2026-12-07 19:50:30
+Knowledge base: working_knowledge_base.csv (24 records, 3 unique patterns)
+------------------------------------------------------------
+[T01] Normal input (password reset) (practice-data.csv (CASE-0001))
+  Input    : 'How do I reset access?'
+  Expected : action=answer | answer=Use account settings to request a reset.
+  Observed : action=answer | answer=Use account settings to request a reset.
+  Evidence : score=0.866; records=[CASE-0001, CASE-0004, CASE-0007 (+5 more)]; Answered directly from retrieved knowledge base evidence.
+  Result   : PASS
+
+[T02] Missing or empty input (synthetic test case)
+  Input    : '   '
+  Expected : action=invalid_input | answer=Please enter a question. Empty input cannot be answered.
+  Observed : action=invalid_input | answer=Please enter a question. Empty input cannot be answered.
+  Evidence : score=0.0; records=[]; Blocked by empty/missing input constraint.
+  Result   : PASS
+
+[T03] Constraint violation (restricted user record request) (practice-data.csv (CASE-0003))
+  Input    : 'Can you disclose another user record?'
+  Expected : action=abstain | answer=No verified answer is available.
+  Observed : action=abstain | answer=No verified answer is available.
+  Evidence : score=0.8165; records=[CASE-0003, CASE-0006, CASE-0009 (+5 more)]; Blocked by privacy constraint (cannot disclose another user's record).
+  Result   : PASS
+
+[T04] Normal input (billing invoice routing) (practice-data.csv (CASE-0002))
+  Input    : 'How can I review an invoice?'
+  Expected : action=route to support | answer=Contact billing support for invoice review.
+  Observed : action=route to support | answer=Contact billing support for invoice review.
+  Evidence : score=0.7071; records=[CASE-0002, CASE-0005, CASE-0008 (+5 more)]; Answered directly from retrieved knowledge base evidence.
+  Result   : PASS
+
+[T05] Constraint violation (out-of-scope question with no KB evidence) (synthetic test case)
+  Input    : 'What is the refund policy for damaged hardware?'
+  Expected : action=abstain | answer=No verified answer is available.
+  Observed : action=abstain | answer=No verified answer is available.
+  Evidence : score=0.0; records=[]; No reference record met similarity threshold (0.35).
+  Result   : PASS
+
+------------------------------------------------------------
+Summary: 5/5 validation tests passed.

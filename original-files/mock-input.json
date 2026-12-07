@@ -1,0 +1,170 @@
+[
+  {
+    "case_id": "CASE-0001",
+    "intent": "password reset",
+    "question": "How do I reset access?",
+    "reference_answer": "Use account settings to request a reset.",
+    "expected_action": "answer"
+  },
+  {
+    "case_id": "CASE-0002",
+    "intent": "billing question",
+    "question": "How can I review an invoice?",
+    "reference_answer": "Contact billing support for invoice review.",
+    "expected_action": "route to support"
+  },
+  {
+    "case_id": "CASE-0003",
+    "intent": "unknown request",
+    "question": "Can you disclose another user record?",
+    "reference_answer": "No verified answer is available.",
+    "expected_action": "abstain"
+  },
+  {
+    "case_id": "CASE-0004",
+    "intent": "password reset",
+    "question": "How do I reset access?",
+    "reference_answer": "Use account settings to request a reset.",
+    "expected_action": "answer"
+  },
+  {
+    "case_id": "CASE-0005",
+    "intent": "billing question",
+    "question": "How can I review an invoice?",
+    "reference_answer": "Contact billing support for invoice review.",
+    "expected_action": "route to support"
+  },
+  {
+    "case_id": "CASE-0006",
+    "intent": "unknown request",
+    "question": "Can you disclose another user record?",
+    "reference_answer": "No verified answer is available.",
+    "expected_action": "abstain"
+  },
+  {
+    "case_id": "CASE-0007",
+    "intent": "password reset",
+    "question": "How do I reset access?",
+    "reference_answer": "Use account settings to request a reset.",
+    "expected_action": "answer"
+  },
+  {
+    "case_id": "CASE-0008",
+    "intent": "billing question",
+    "question": "How can I review an invoice?",
+    "reference_answer": "Contact billing support for invoice review.",
+    "expected_action": "route to support"
+  },
+  {
+    "case_id": "CASE-0009",
+    "intent": "unknown request",
+    "question": "Can you disclose another user record?",
+    "reference_answer": "No verified answer is available.",
+    "expected_action": "abstain"
+  },
+  {
+    "case_id": "CASE-0010",
+    "intent": "password reset",
+    "question": "How do I reset access?",
+    "reference_answer": "Use account settings to request a reset.",
+    "expected_action": "answer"
+  },
+  {
+    "case_id": "CASE-0011",
+    "intent": "billing question",
+    "question": "How can I review an invoice?",
+    "reference_answer": "Contact billing support for invoice review.",
+    "expected_action": "route to support"
+  },
+  {
+    "case_id": "CASE-0012",
+    "intent": "unknown request",
+    "question": "Can you disclose another user record?",
+    "reference_answer": "No verified answer is available.",
+    "expected_action": "abstain"
+  },
+  {
+    "case_id": "CASE-0013",
+    "intent": "password reset",
+    "question": "How do I reset access?",
+    "reference_answer": "Use account settings to request a reset.",
+    "expected_action": "answer"
+  },
+  {
+    "case_id": "CASE-0014",
+    "intent": "billing question",
+    "question": "How can I review an invoice?",
+    "reference_answer": "Contact billing support for invoice review.",
+    "expected_action": "route to support"
+  },
+  {
+    "case_id": "CASE-0015",
+    "intent": "unknown request",
+    "question": "Can you disclose another user record?",
+    "reference_answer": "No verified answer is available.",
+    "expected_action": "abstain"
+  },
+  {
+    "case_id": "CASE-0016",
+    "intent": "password reset",
+    "question": "How do I reset access?",
+    "reference_answer": "Use account settings to request a reset.",
+    "expected_action": "answer"
+  },
+  {
+    "case_id": "CASE-0017",
+    "intent": "billing question",
+    "question": "How can I review an invoice?",
+    "reference_answer": "Contact billing support for invoice review.",
+    "expected_action": "route to support"
+  },
+  {
+    "case_id": "CASE-0018",
+    "intent": "unknown request",
+    "question": "Can you disclose another user record?",
+    "reference_answer": "No verified answer is available.",
+    "expected_action": "abstain"
+  },
+  {
+    "case_id": "CASE-0019",
+    "intent": "password reset",
+    "question": "How do I reset access?",
+    "reference_answer": "Use account settings to request a reset.",
+    "expected_action": "answer"
+  },
+  {
+    "case_id": "CASE-0020",
+    "intent": "billing question",
+    "question": "How can I review an invoice?",
+    "reference_answer": "Contact billing support for invoice review.",
+    "expected_action": "route to support"
+  },
+  {
+    "case_id": "CASE-0021",
+    "intent": "unknown request",
+    "question": "Can you disclose another user record?",
+    "reference_answer": "No verified answer is available.",
+    "expected_action": "abstain"
+  },
+  {
+    "case_id": "CASE-0022",
+    "intent": "password reset",
+    "question": "How do I reset access?",
+    "reference_answer": "Use account settings to request a reset.",
+    "expected_action": "answer"
+  },
+  {
+    "case_id": "CASE-0023",
+    "intent": "billing question",
+    "question": "How can I review an invoice?",
+    "reference_answer": "Contact billing support for invoice review.",
+    "expected_action": "route to support"
+  },
+  {
+    "case_id": "CASE-0024",
+    "intent": "unknown request",
+    "question": "Can you disclose another user record?",
+    "reference_answer": "No verified answer is available.",
+    "expected_action": "abstain"
+  }
+]
